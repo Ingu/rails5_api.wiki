@@ -1,4 +1,3 @@
-# Companies   
 ### Show all companies
 GET    /companies     
 ### Create company                    
